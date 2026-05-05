@@ -9,26 +9,27 @@
   <img src="https://komarev.com/ghpvc/?username=Garvedev&style=for-the-badge&color=35D0BA&label=Profile+views" alt="Profile views" />
 </div>
 
-<h2 align="center">Full-stack developer building frontend, automation, Telegram bots, and practical backend systems.</h2>
+<h2 align="center">Full-stack developer focused on frontend, automation, Telegram bots, and backend systems.</h2>
 
 <p align="center">
-  I work across user interfaces, backend logic, integrations, and deployment.
-  I like building software that solves real tasks, stays clean, and can be improved without rewriting everything from scratch.
+  EN: I build practical software with clean interfaces, useful automation, and real deployment in mind.
+  <br />
+  RU: Делаю практичные проекты: интерфейсы, автоматизацию, Telegram-ботов, backend и интеграции.
 </p>
 
 ---
 
-### Core Areas
+### What I Do / Чем занимаюсь
 
-```text
-frontend     clean web interfaces, dashboards, and user flows
-bots         Telegram workflows, notifications, and control panels
-automation   scripts and services that remove repetitive infrastructure work
-backend      Django/FastAPI apps, data models, APIs, and integrations
-ai           currently studying AI and applying it to practical products
-```
+| Area | EN | RU |
+| --- | --- | --- |
+| Frontend | Clean web interfaces, dashboards, and user flows. | Аккуратные интерфейсы, панели управления и удобные сценарии. |
+| Automation | Scripts and services that remove repetitive manual work. | Скрипты и сервисы, которые убирают ручную рутину. |
+| Telegram bots | Bots, alerts, control panels, and Mini App workflows. | Боты, уведомления, панели управления и Telegram Mini App. |
+| Backend | Django/FastAPI apps, APIs, data models, and integrations. | Django/FastAPI, API, модели данных и внешние интеграции. |
+| AI | Studying AI and applying it to practical products. | Изучаю AI и пробую применять его в реальных продуктах. |
 
-### Toolkit
+### Toolkit / Стек
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-08111F?style=for-the-badge&logo=python&logoColor=7CFFCB" alt="Python" />
@@ -45,46 +46,85 @@ ai           currently studying AI and applying it to practical products
   <img src="https://img.shields.io/badge/GitHub_Actions-08111F?style=for-the-badge&logo=githubactions&logoColor=F7B801" alt="GitHub Actions" />
 </div>
 
-### Selected Projects
+### Selected Projects / Проекты
 
-| Project | What it shows | Stack |
-| --- | --- | --- |
-| [SwiftShield](https://github.com/Garvedev/SwiftShield) | VPN service platform with Telegram login, user dashboard, subscription/key automation, YooKassa payments, 3x-UI integration, Docker and Nginx deployment. | Django, Python, Telegram Bot API, Docker, Nginx |
-| [VigilUpBot](https://github.com/Garvedev/VigilUpBot) | Telegram monitoring bot with uptime checks, SSL alerts, port checks, incident history, public status pages, FastAPI panel, and Telegram Mini App. | Python, FastAPI, aiohttp, Telegram Bot API, Docker |
-| [SelectelFinder](https://github.com/Garvedev/SelectelfinderBot) | Selectel/OpenStack automation for finding and validating Floating IPs, provisioning temporary servers, VLESS testing queue, and Termux worker flow. | Python, OpenStack SDK, pyTelegramBotAPI, aiohttp, systemd |
+<table>
+  <tr>
+    <td>
+      <h3>SwiftShield</h3>
+      <p><b>EN:</b> VPN service platform with Telegram login, user dashboard, subscription/key automation, YooKassa payments, 3x-UI integration, Docker and Nginx deployment.</p>
+      <p><b>RU:</b> платформа VPN-сервиса с авторизацией через Telegram, личным кабинетом, автоматизацией ключей, оплатой, интеграцией с 3x-UI и деплоем.</p>
+      <p><code>Django</code> <code>Python</code> <code>Telegram Bot API</code> <code>Docker</code> <code>Nginx</code></p>
+      <a href="https://github.com/Garvedev/SwiftShield">
+        <img src="https://img.shields.io/badge/GitHub-Repo-08111F?style=for-the-badge&logo=github&logoColor=white" alt="SwiftShield GitHub repository" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>VigilUpBot</h3>
+      <p><b>EN:</b> Telegram monitoring bot with uptime checks, SSL alerts, port checks, incident history, public status pages, FastAPI panel, and Mini App.</p>
+      <p><b>RU:</b> Telegram-бот для мониторинга сайтов: uptime, SSL, порты, история инцидентов, публичные status pages, FastAPI-панель и Mini App.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>aiohttp</code> <code>Telegram Bot API</code> <code>Docker</code></p>
+      <a href="https://github.com/Garvedev/VigilUpBot">
+        <img src="https://img.shields.io/badge/GitHub-Repo-08111F?style=for-the-badge&logo=github&logoColor=white" alt="VigilUpBot GitHub repository" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>SelectelFinder</h3>
+      <p><b>EN:</b> Selectel/OpenStack automation for finding and validating Floating IPs, provisioning temporary servers, VLESS testing queue, and Termux worker flow.</p>
+      <p><b>RU:</b> автоматизация Selectel/OpenStack для поиска Floating IP, временных серверов, очереди VLESS-тестов и проверки через Termux worker.</p>
+      <p><code>Python</code> <code>OpenStack SDK</code> <code>pyTelegramBotAPI</code> <code>aiohttp</code> <code>systemd</code></p>
+      <a href="https://github.com/Garvedev/SelectelfinderBot">
+        <img src="https://img.shields.io/badge/GitHub-Repo-08111F?style=for-the-badge&logo=github&logoColor=white" alt="SelectelFinder GitHub repository" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-### GitHub Pulse
+### Activity / Активность
 
 <div align="center">
-  <img height="162" src="https://github-readme-stats.vercel.app/api?username=Garvedev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&custom_title=GitHub%20Stats" alt="GitHub stats" />
-  <img height="162" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Garvedev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <a href="https://github.com/Garvedev?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-GitHub-08111F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" />
+  </a>
+  <a href="https://github.com/Garvedev?tab=stars">
+    <img src="https://img.shields.io/badge/Stars-GitHub-08111F?style=for-the-badge&logo=github&logoColor=F7B801" alt="GitHub stars" />
+  </a>
+  <a href="https://github.com/Garvedev">
+    <img src="https://img.shields.io/badge/Profile-GitHub-08111F?style=for-the-badge&logo=github&logoColor=35D0BA" alt="GitHub profile" />
+  </a>
 </div>
+
+### Focus / Фокус
+
+| EN | RU |
+| --- | --- |
+| Ship practical tools with real deployment in mind. | Делать практичные инструменты, которые можно реально развернуть. |
+| Build interfaces that are clean before they are flashy. | Сначала чистый и понятный интерфейс, потом визуальные эффекты. |
+| Automate infrastructure-heavy work instead of doing it by hand. | Автоматизировать сложную инфраструктурную рутину. |
+| Keep growing as a full-stack developer and study AI. | Расти как full-stack разработчик и изучать AI. |
+
+### Languages / Языки
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Garvedev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://img.shields.io/badge/Russian-native-08111F?style=for-the-badge&color=08111F&labelColor=08111F" alt="Russian native" />
+  <img src="https://img.shields.io/badge/English-working-08111F?style=for-the-badge&color=08111F&labelColor=08111F" alt="English working level" />
 </div>
 
-### Focus
-
-```text
-ship practical tools with real deployment in mind
-build interfaces that are clean before they are flashy
-automate infrastructure-heavy work instead of doing it by hand
-keep growing as a full-stack developer and study AI
-```
-
-### Contact
+### Contact / Контакты
 
 <div align="center">
   <a href="https://t.me/Garvedd">
-    <img src="https://img.shields.io/badge/Telegram-08111F?style=for-the-badge&logo=telegram&logoColor=8ECAE6" alt="Telegram" />
+    <img src="https://img.shields.io/badge/Telegram-Garvedd-08111F?style=for-the-badge&logo=telegram&logoColor=8ECAE6" alt="Telegram Garvedd" />
   </a>
 </div>
 
 <!--
 Profile setup:
-1. Create or use a public repository named exactly Garvedev/Garvedev.
-2. Put this README.md and the assets folder in it.
-3. Pin SwiftShield, VigilUpBot, and SelectelfinderBot on GitHub.
-4. If the GitHub username changes again, replace Garvedev everywhere.
+1. Repository name must be exactly Garvedev/Garvedev.
+2. Keep README.md and assets/hero.svg in the repository root.
+3. Pin public repositories after making them visible.
 -->
